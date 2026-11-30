@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>広島ピースツアー つあろぐ — OGP案 見比べボード</title>
+<style>
+  :root {
+    --red: #e82d24;
+    --bg: #f4f3f0;
+    --ink: #1a1a1a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    padding: 40px 20px 80px;
+  }
+  header {
+    max-width: 960px;
+    margin: 0 auto 36px;
+  }
+  header h1 {
+    font-size: 24px;
+    margin: 0 0 8px;
+  }
+  header p {
+    margin: 4px 0;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .grid {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  }
+  .card .num {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 20px 0;
+  }
+  .card .num .badge {
+    background: var(--red);
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 999px;
+    padding: 4px 14px;
+  }
+  .card .num .angle {
+    font-size: 14px;
+    color: #666;
+  }
+  .card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 14px;
+  }
+  .card .meta {
+    padding: 14px 20px 18px;
+    font-size: 13px;
+    color: #777;
+  }
+  footer {
+    max-width: 960px;
+    margin: 40px auto 0;
+    font-size: 13px;
+    color: #777;
+    line-height: 1.8;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>広島ピースツアー つあろぐ — OGP案 見比べボード</h1>
+  <p>対象ページ: <code>yukitchy.github.io/hiroshima-tsuarogu-preview</code></p>
+  <p>仕様: 1200×630 / 黒基調＋白の太字タイトル＋赤いアンダーライン / ツアー当日の実写真（石飛さんのガイド中・自転車ツアー・平和大通り・懇親会の様子）</p>
+  <p>番号で選んでください。選択後に本番ページへ og:image を設定します（石飛さんへの送信はまだしていません）。</p>
+</header>
+<div class="grid">
+  <div class="card">
+    <div class="num"><span class="badge">案1</span><span class="angle">インタビュー風</span></div>
+    <img src="img/1_interview.png" alt="案1 インタビュー風" width="1200" height="630">
+    <div class="meta">広島ピースツアー つあろぐ｜ガイドに聞いた道中記 — 石飛さんが語るカット</div>
+  </div>
+  <div class="card">
+    <div class="num"><span class="badge">案2</span><span class="angle">自転車ツアーの躍動感</span></div>
+    <img src="img/2_cycling.png" alt="案2 自転車ツアーの躍動感" width="1200" height="630">
+    <div class="meta">広島ピースツアー つあろぐ｜自転車で巡る広島 — 紅葉の中を走るグループ</div>
+  </div>
+  <div class="card">
+    <div class="num"><span class="badge">案3</span><span class="angle">平和大通りの印象</span></div>
+    <img src="img/3_boulevard.png" alt="案3 平和大通りの印象" width="1200" height="630">
+    <div class="meta">広島ピースツアー つあろぐ｜平和大通りを走った日 — 自転車レーン標識と並木</div>
+  </div>
+  <div class="card">
+    <div class="num"><span class="badge">案4</span><span class="angle">石飛さんの言葉</span></div>
+    <img src="img/4_kotoba.png" alt="案4 石飛さんの言葉" width="1200" height="630">
+    <div class="meta">広島ピースツアー つあろぐ｜石飛さんが遺した言葉 — 平和記念公園での一枚</div>
+  </div>
+  <div class="card">
+    <div class="num"><span class="badge">案5</span><span class="angle">参加者目線</span></div>
+    <img src="img/5_guest.png" alt="案5 参加者目線" width="1200" height="630">
+    <div class="meta">広島ピースツアー つあろぐ｜参加者が見た一日 — ツアー後の懇親会</div>
+  </div>
+</div>
+<footer>
+  候補作成・ボード公開まで。本番ページへの反映は選択後。
+</footer>
+</body>
+</html>
